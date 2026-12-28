@@ -40,20 +40,32 @@ Um nome por ilha, com esta prioridade: nome do pino no **Z80** → nome no **SCL
 
 ## Jumpers e pontes
 
-Os jumpers de fio estão no KiCad como resistências de 0 Ω (`JMP1`…`JMP5`).
+### Selecção do tipo de ROM (W1 a W4, JMP1, JMP2)
+
+Ao lado da ROM (U3, 28 pinos) há um grupo de jumpers que **mudam o caminho dos sinais para a ROM**. Servem para a mesma placa aceitar **três tipos de ROM/EPROM compatíveis**: conforme o integrado montado, fecham-se uns e abrem-se outros.
+
+O que o cobre mostra, pino a pino da ROM:
+
+| Pino da ROM | Pode receber | Jumper | Nesta placa |
+|---|---|---|---|
+| 20 (CE) | `ROM_CE` (linha da R23 e da posição 24B da ficha de expansão) | `JMP1` | fechado (fio) |
+| 22 (OE) | `ROM_OE` | pista directa | ligado |
+| 22 (OE) | `RD` | `W2` | aberto |
+| 27 | 5 V | `JMP2` | fechado (fio) |
+| 27 | `MREQ` | `W3` | aberto |
+
+- `W1` e `W4` fazem parte do mesmo grupo; ainda não estão no ficheiro KiCad como componentes.
+- Os jumpers de fio estão no KiCad como resistências de 0 Ω.
+
+### Outros
 
 | Ref. | Estado nesta placa | O que liga |
 |---|---|---|
-| `JMP1` | fio | `ROM_CE`: pino 20 da ROM à linha que vai à ficha de expansão (posição 24B) e à R23 |
-| `JMP2` | fio | 5 V ao pino 27 da ROM |
 | `JMP3` | fio | une duas partes da massa |
 | `JMP4` | fio | 9 V à bobina L3 (conversor) |
 | `JMP5` | fio preto | `IORQ` do Z80 a `IORQGE` (pino 32 do SCLD e ficha de expansão). No esquema original da Timex aparece como "JUMPER" |
-| `W2` | aberta | lugar para ligar o pino 22 da ROM ao `RD` |
-| `W3` | aberta | lugar para ligar o pino 27 da ROM ao `MREQ` |
 | `LK4` | aberta | ponte junto à ficha do joystick (um lado à massa) |
 
-- A zona de `JMP1`, `JMP2`, `W2` e `W3`, ao lado da ROM, é a que permite adaptar a placa a outros tipos de ROM/EPROM.
 - **`JMP5` sem fio:** foi acrescentada uma via exposta (sem máscara) logo acima do furo de baixo. Uma gota de solda entre a via e o furo faz a mesma ligação que o fio. Esta via **não existe na placa original**.
 - `LK2` (PAL/NTSC, pino 20 do MC1377) e `LK3` (50/60 Hz, pino 26 do SCLD) ainda não estão no ficheiro como componentes.
 
