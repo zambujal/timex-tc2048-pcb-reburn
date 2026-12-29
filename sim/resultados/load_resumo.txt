@@ -1,0 +1,14 @@
+tempo simulado           : 2750 ms
+relogio do Z80 (CPUCLK)  : 3378 kHz
+buscas de instrucao (M1) : 1122146
+leituras da ROM          : 1585369   erradas: 0
+escritas na RAM          : 204468
+leituras da RAM conferidas: 220808   erradas: 0
+leituras indefinidas (X) : 0
+leituras de valores indefinidos escritos pelo proprio Z80 (registos nunca carregados): 21583
+escritas em portos       : 11   cor da borda: 7
+interrupcoes (INT)       : 165
+RAMTOP escrito (5CB4/5)  : 255,255
+ultimo PC                : 05F1
+amostras de video por cor (preto azul vermelho magenta verde ciano amarelo branco):
+  16454441 0 1321588 0 0 1150808 0 19880986

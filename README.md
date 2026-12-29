@@ -12,6 +12,7 @@ Cópia em KiCad da placa de um **Timex Computer 2048 original** (placa **PCP4**,
 |---|---|
 | `kicad/` | `TC2048_PCP4_306-950100-04B_com_scans.kicad_pcb` — o ficheiro de trabalho original em KiCad 10, com os scans das duas faces embutidos por baixo das pistas (61 MB)<br>`TC2048_PCP4_306-950100-04B.kicad_pcb` — a mesma placa sem os scans (2 MB), mais leve para abrir |
 | `explorer/` | Explorador interactivo: clica-se numa pista, furo ou via e tudo o que está ligado fica destacado, com a lista de pinos |
+| `sim/` | Simulação da placa gerada a partir do PCB (Z80 + SCLD + ROM + RAM): arranca e aceita `LOAD ""`. Ver [sim/README.md](sim/README.md) |
 | `scans/` | Scans a 600 dpi da face de cima e da face de baixo (a de baixo está alinhada com a de cima) |
 
 ### Explorador
@@ -25,6 +26,18 @@ Abre `explorer/index.html` num navegador, ou, com o GitHub Pages ligado neste re
 - **Procura:** nome de rede (`IORQ`, `SD3`, `RAS`…) ou de peça (`U2`, `R35`…).
 
 Serve para reparar: seguir um sinal de um pino até onde ele vai.
+
+## Prova por simulação
+
+A pasta [`sim/`](sim/README.md) tem uma simulação em que a placa é gerada directamente do ficheiro KiCad, pino a pino, e posta a correr com a ROM do TC2048, um Z80 (T80) e o SCLD em VHDL:
+
+| | |
+|---|---|
+| ![arranque](sim/resultados/sim_1_arranque.png) | ![LOAD](sim/resultados/sim_2_load.png) |
+
+- 1,58 milhões de leituras da ROM e 220 mil leituras da RAM conferidas, sem nenhuma errada; teste de RAM passa com 48 K.
+- O teclado funciona através dos díodos e da ficha do PCB: `LOAD ""` escrito tecla a tecla.
+- É uma simulação lógica: não prova tempos nem a parte analógica (fonte, vídeo composto, som). Os limites estão descritos em [sim/README.md](sim/README.md).
 
 ## A placa
 
@@ -53,6 +66,16 @@ O que o cobre mostra, pino a pino da ROM:
 | 22 (OE) | `RD` | `W2` | aberto |
 | 27 | 5 V | `JMP2` | fechado (fio) |
 | 27 | `MREQ` | `W3` | aberto |
+
+Combinações confirmadas na simulação:
+
+| ROM montada | JMP2 (5 V no pino 27) | W2 (RD no pino 22) | W3 (MREQ no pino 27) |
+|---|---|---|---|
+| ROM de máscara original (só `/CE` no pino 20) | fechado | aberto | aberto |
+| EPROM 27128 | fechado | **fechado** | aberto |
+| ROM com segunda selecção activa a 0 no pino 27 | **aberto** | aberto | **fechado** |
+
+Com uma EPROM 27128 e o W2 aberto a máquina não arranca (o `/OE` fica no ar). O JMP2 e o W3 nunca se fecham os dois ao mesmo tempo: ligava os 5 V ao `MREQ`.
 
 - `W1` e `W4` fazem parte do mesmo grupo; ainda não estão no ficheiro KiCad como componentes.
 - Os jumpers de fio estão no KiCad como resistências de 0 Ω.

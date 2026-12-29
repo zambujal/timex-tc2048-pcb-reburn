@@ -1,0 +1,5 @@
+work/
+t80/
+TC2048.rom
+*.o
+*_video*.txt

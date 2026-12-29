@@ -1,0 +1,12 @@
+== Tipo de ROM e jumpers da ROM (ROM do TC2048, 4 ms) ==
+ROM de mascara, placa como esta                | ROM 2454   erradas: 0        | RAM 0   erradas: 0     | X 0      | borda vermelha 16128
+EPROM 27128, W2 aberto                         | ROM 0   erradas: 0           | RAM 0   erradas: 0     | X 3263   | borda vermelha 16128
+EPROM 27128, W2 fechado (RD no pino 22)        | ROM 2454   erradas: 0        | RAM 0   erradas: 0     | X 0      | borda vermelha 16128
+ROM com seleccao no pino 27, JMP2 (5 V)        | ROM 1187   erradas: 1187     | RAM 0   erradas: 0     | X 0      | borda vermelha 16128
+ROM com seleccao no pino 27, W3 (MREQ)         | ROM 2454   erradas: 0        | RAM 0   erradas: 0     | X 0      | borda vermelha 16128
+
+== Resto da placa (ROM de diagnostico: borda vermelha + escrita/leitura em 17 enderecos de RAM) ==
+placa como esta                                | ROM 3190   erradas: 0        | RAM 17   erradas: 0    | X 0      | borda vermelha 27327
+sem o fio JMP5 (IORQ-IORQGE)                   | ROM 3193   erradas: 0        | RAM 17   erradas: 7    | X 0      | borda vermelha 16122
+sem U15, com R13-R20                           | ROM 3190   erradas: 0        | RAM 17   erradas: 0    | X 0      | borda vermelha 27327
+sem U15 e sem R13-R20                          | ROM 3190   erradas: 0        | RAM 10   erradas: 0    | X 7      | borda vermelha 27327
