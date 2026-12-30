@@ -19,7 +19,7 @@ Cópia em KiCad da placa de um **Timex Computer 2048 original** (placa **PCP4**,
 ### Explorador
 
 Abre `explorer/index.html` num navegador, ou, com o GitHub Pages ligado neste repositório:
-<https://zambujal.github.io/timex-tc2048-pcb-reburn/explorer/>
+<https://zambujal.github.io/timex-tc2048-pcb-reburn/V1%20original/explorer/>
 
 - **Clicar** numa pista, furo ou via: a ilha (rede) inteira fica amarela e aparece o nome e os pinos ligados. As pistas da face de baixo ficam a tracejado.
 - **Cima / Baixo / Massa / Foto:** ligam e desligam cada face, as zonas de massa e a fotografia da placa real por baixo das pistas (ligada ao abrir).
