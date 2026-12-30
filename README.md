@@ -41,7 +41,7 @@ A pasta [`sim/`](sim/README.md) tem uma simulação em que a placa é gerada dir
 
 ## A placa
 
-- Timex Computer 2048, placa PCP4, `306-950100-04B`. Dimensões no ficheiro: 251,9 × 112,1 mm.
+- Timex Computer 2048, placa PCP4, `306-950100-04B`. Dimensões no ficheiro: 251,5 × 112,1 mm, cantos arredondados com raio de 1 mm.
 - 179 componentes, 173 redes, 430 vias, duas faces.
 - Z80, SCLD Timex (PLCC 68), ROM de 28 pinos, RAM dinâmica 4416, 74LS157 ×2, 74LS244, 74LS32, MC1377 (codificador PAL), modulador, conversor para 12 V.
 - A ficha de expansão tem a mesma ordem de sinais do ZX Spectrum.
@@ -117,7 +117,7 @@ O objectivo é uma cópia fiel, com estas excepções feitas de propósito:
 - Se o C26 é montado; um furo de fio em (132.1, 96.9) ainda sem explicação.
 - Valores de alguns componentes: vêm da lista de material do Service Manual (Issue 03/04), que se lê mal em alguns algarismos; os duvidosos têm "?" no ficheiro.
 - Em falta como componentes: Q6, R22, J4, LK2, LK3, W1, W4.
-- Cantos da placa desenhados em esquadria; a forma real não foi confirmada.
+- Medida exacta da placa: o contorno vem dos scans (a largura foi reduzida 0,4 mm do lado direito, pelo scan de baixo); falta confirmar com paquímetro na placa real.
 - Restam dois avisos de distância curta no DRC: `CSYNC` a 0,12 mm do pino 1 do U6 e `RGB_OR` a 0,15 mm do furo 2 do C29.
 - Esquema (schematic) feito a partir deste PCB: por fazer.
 
