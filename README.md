@@ -13,6 +13,7 @@ Cópia em KiCad da placa de um **Timex Computer 2048 original** (placa **PCP4**,
 | `kicad/` | `TC2048_PCP4_306-950100-04B_com_scans.kicad_pcb` — o ficheiro de trabalho original em KiCad 10, com os scans das duas faces embutidos por baixo das pistas (61 MB)<br>`TC2048_PCP4_306-950100-04B.kicad_pcb` — a mesma placa sem os scans (2 MB), mais leve para abrir |
 | `explorer/` | Explorador interactivo: clica-se numa pista, furo ou via e tudo o que está ligado fica destacado, com a lista de pinos |
 | `sim/` | Simulação da placa gerada a partir do PCB (Z80 + SCLD + ROM + RAM): arranca e aceita `LOAD ""`. Ver [sim/README.md](sim/README.md) |
+| `BOM.md`, `bom.csv` | Lista de peças tirada do ficheiro KiCad |
 | `scans/` | Scans a 600 dpi da face de cima e da face de baixo (a de baixo está alinhada com a de cima) |
 
 ### Explorador

@@ -1,0 +1,77 @@
+Grupo,Valor,Qtd,Referências
+Integrados,74LS245,1,U4
+Integrados,74LS244,1,U5
+Integrados,74LS157,2,U13 U14
+Integrados,74LS244 (ou R13–R20 em vez dele),1,U15
+Integrados,74LS32,1,U16
+Integrados,4416,6,U6 U7 U8 U9 U10 U11
+Integrados,MC1377,1,U12
+Integrados,ROM 16K (23128 ou EPROM 27128),1,U3
+Integrados,SCLD,1,U2
+Integrados,Z80A,1,U1
+Transístores,2N2222,1,Q2
+Transístores,ZTX313,2,Q3 Q5
+Transístores,ZTX450,1,Q4
+Transístores,ZTX750,1,Q1
+Díodos,1N4148,14,D1 D2 D3 D4 D5 D6 D7 D8 D9 D10 D13 D15 D16 D20
+Díodos,1N4001,3,D11 D12 D14
+Díodos,5V1,2,D17 D19
+Díodos,12V,1,D18
+LED,LED,1,LD1
+Regulador,7805,1,VR1
+Cristais,"14,112 MHz",1,X2
+Cristais,4.43619MHz,1,X1
+Bobinas,22uH,1,L2
+Bobinas,?,1,L3
+Bobinas,"bobina do conversor (6 pinos, com tomada)",1,L1
+Modulador,modulador,1,MD1
+Altifalante,altifalante,1,SP1
+Interruptores,?,1,SW2
+Interruptores,interruptor de alimentação,1,SW1
+Fichas,ficha de alimentação 9 V,1,J1
+Fichas,"jack 3,5 mm (EAR / MIC)",2,J2 J3
+Fichas,DB9 macho (joystick),1,CN3
+Resistências,15R,2,R43 R48
+Resistências,75R,1,R49
+Resistências,100R,2,R45 R51
+Resistências,220R,1,R54
+Resistências,270R,1,R44
+Resistências,470R,11,R13 R14 R15 R16 R17 R18 R19 R20 R28 R29 R30
+Resistências,680R,3,R23 R37 R50
+Resistências,1k,4,R3 R31 R32 R36
+Resistências,1k5,1,R2
+Resistências,2k2,2,R47 R53
+Resistências,4k7,4,R25 R27 R52 R55
+Resistências,4k7?,1,R64
+Resistências,5k1,1,R26
+Resistências,6k8,1,R35
+Resistências,10k,20,R1 R5 R6 R7 R8 R9 R10 R11 R12 R21 R38 R40 R56 R57 R58 R59 R60 R61 R62 R63
+Resistências,33k,2,R24 R42
+Resistências,47k,1,R46
+Resistências,62k,2,R34 R41
+Resistências,100k,1,R39
+Resistências,220k,1,R4
+Resistências,390k,1,R33
+Condensadores,16pF,1,C33
+Condensadores,47pF,1,C34
+Condensadores,47pF?,1,C45
+Condensadores,220pF,2,C31 C32
+Condensadores,1nF,2,C26 C29
+Condensadores,1nF?,1,C40
+Condensadores,10nF,3,C41 C44 C46
+Condensadores,47nF,3,C18 C27 C48
+Condensadores,100nF,21,C1 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C16 C20 C28 C30 C39 C42 C43 C52
+Condensadores,100nF?,1,C15
+Condensadores,1uF,3,C23 C24 C49
+Condensadores,10uF?,1,C2
+Condensadores,22uF,5,C19 C21 C35 C36 C37
+Condensadores,100uF,5,C17 C22 C25 C38 C47
+Condensadores,?,2,C50 C51
+Jumpers (fio / 0 Ω),0R fio (ROM_CE),1,JMP1
+Jumpers (fio / 0 Ω),0R fio (5v),1,JMP2
+Jumpers (fio / 0 Ω),0R fio (ground),1,JMP3
+Jumpers (fio / 0 Ω),0R fio (9V),1,JMP4
+Jumpers (fio / 0 Ω),0R,1,JMP5
+Pontes da ROM,aberta: pino 22 ao RD,1,W2
+Pontes da ROM,aberta: pino 27 ao MREQ,1,W3
+Pontes,ponte aberta,1,LK4
