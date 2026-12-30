@@ -171,7 +171,7 @@ Peças que a placa leva mas que ainda não estão no ficheiro como componentes, 
 - Ficha do teclado (14 vias) e o próprio teclado.
 - Anel de ferrite e fio para a bobina L1, se for enrolada à mão.
 - Dissipador para o regulador 7805.
-- Suportes para os integrados, se quiseres: 1 × PLCC-68 (SCLD), 1 × DIP-40, 1 × DIP-28, 3 × DIP-20, 6 × DIP-18, 2 × DIP-16, 1 × DIP-14.
+- Suportes para os integrados, se quiseres: 1 × PLCC-68 (SCLD), 1 × DIP-40, 1 × DIP-28, 4 × DIP-20, 6 × DIP-18, 2 × DIP-16, 1 × DIP-14.
 - Caixa, e cabo e modulador/saída de vídeo conforme a montagem.
 
 ## Notas
