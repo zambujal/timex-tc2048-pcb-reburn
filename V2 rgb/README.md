@@ -6,7 +6,7 @@ A mesma placa da [V1 original](../V1%20original/README.md), sem nenhuma pista al
 
 ## CN4
 
-Seis furos em linha, passo de 2,54 mm, encostados à borda de baixo da caixa do modulador, do lado de fora (x de 48,3 a 61,0 mm, y = 54,6 mm), entre a ponte LK4 e a legenda MD1. Furos redondos de 1,7 mm com broca de 1 mm, para uma régua de pinos.
+Seis furos em linha, passo de 2,54 mm, encostados à borda de baixo da caixa do modulador, do lado de fora (x de 61,0 a 73,7 mm, y = 54,6 mm), à direita do sítio onde, em algumas placas, uma patilha da caixa do modulador é soldada ao plano de massa. Furos redondos de 1,7 mm com broca de 1 mm, para uma régua de pinos.
 
 | Pino | Sinal | Rede | Origem |
 |---|---|---|---|
