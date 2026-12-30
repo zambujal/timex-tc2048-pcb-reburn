@@ -7,4 +7,4 @@ Cópia em KiCad da placa de um Timex Computer 2048 original, traçada à mão po
 | Pasta | O que é |
 |---|---|
 | [`V1 original/`](V1%20original/README.md) | A cópia fiel da placa: KiCad, explorador interactivo, scans, simulação e lista de peças |
-| [`V2 rgb/`](V2%20rgb/README.md) | A mesma placa com uma ficha a mais para saída RGB e som (em curso) |
+| [`V2a rgb/`](V2a%20rgb/README.md) | A mesma placa com uma ficha a mais (CN4) para um módulo de vídeo, som e cassete no lugar do modulador |
