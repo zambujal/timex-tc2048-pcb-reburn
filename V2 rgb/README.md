@@ -6,7 +6,7 @@ A mesma placa da [V1 original](../V1%20original/README.md), sem nenhuma pista al
 
 ## CN4
 
-Seis furos em linha, passo de 2,54 mm, no meio do plano de massa do modulador (x de 58,4 a 71,1 mm, y = 53,3 mm). Furos alongados (1,7 × 3 mm, broca de 1 mm), para régua de pinos ou módulo de borda castelada.
+Seis furos em linha, passo de 2,54 mm, encostados à borda de baixo da caixa do modulador, do lado de fora (x de 48,3 a 61,0 mm, y = 54,6 mm), entre a ponte LK4 e a legenda MD1. Furos redondos de 1,7 mm com broca de 1 mm, para uma régua de pinos.
 
 | Pino | Sinal | Rede | Origem |
 |---|---|---|---|
@@ -19,4 +19,4 @@ Seis furos em linha, passo de 2,54 mm, no meio do plano de massa do modulador (x
 
 São sinais lógicos directos do SCLD. A mistura do brilho, os níveis para 75 Ω e a ficha de saída ficam no módulo, que recebe a massa, os 5 V e o vídeo composto pelos furos do modulador (MD1).
 
-Com o modulador original montado estes furos ficam por baixo da caixa metálica; nesse caso não se põem pinos.
+A ficha fica fora da caixa metálica do modulador (que assenta na placa), por isso pode coexistir com o modulador original.
