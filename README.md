@@ -101,6 +101,7 @@ O objectivo é uma cópia fiel, com estas excepções feitas de propósito:
 - Furos radiais acrescentados em alguns condensadores electrolíticos (os axiais já são difíceis de encontrar), por exemplo C22 e C38.
 - Serigrafia refeita, com o valor ao lado da referência e um traço a unir os furos alternativos que são o mesmo pino.
 - Recorte na ficha de expansão (posição 5) com os cantos arredondados.
+- Tabela dos jumpers da ROM na serigrafia de baixo, entre as duas filas de pinos da ROM (que jumpers fechar para cada tipo de ROM).
 
 ## O que foi verificado
 
