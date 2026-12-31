@@ -7,6 +7,4 @@ Cópia em KiCad da placa de um Timex Computer 2048 original, traçada à mão po
 | Pasta | O que é |
 |---|---|
 | [`V1 original/`](V1%20original/README.md) | A cópia fiel da placa: KiCad, explorador interactivo, scans, simulação e lista de peças |
-| [`V2a rgb/`](V2a%20rgb/README.md) | A mesma placa com uma ficha a mais (CN4) para um módulo de vídeo, som e cassete no lugar do modulador |
-| [`V2b ay/`](V2b%20ay/README.md) | A V2a com uma segunda ficha (CN5) com os dados e os sinais do AY (traçado automático, DRC por confirmar) |
-| [`V2c cpld/`](V2c%20cpld/README.md) | A V2a preparada para 128K com memórias 4464: ponte de solda no multiplexador de endereços |
+| [`V3 addons/`](V3%20addons/README.md) | A mesma placa com fichas para RGB e AY e duas pontes de solda. Com o SCLD e a ROM originais é um TC2048; com um CPLD, a ROM do 128K e memórias 4464 é um Spectrum 128K. Simulada, ainda não fabricada |
