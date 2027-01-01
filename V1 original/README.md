@@ -11,6 +11,7 @@ Cópia em KiCad da placa de um **Timex Computer 2048 original** (placa **PCP4**,
 | Pasta | Conteúdo |
 |---|---|
 | `kicad/` | `TC2048_PCP4_306-950100-04B_com_scans.kicad_pcb` — o ficheiro de trabalho original em KiCad 10, com os scans das duas faces embutidos por baixo das pistas (61 MB)<br>`TC2048_PCP4_306-950100-04B.kicad_pcb` — a mesma placa sem os scans (2 MB), mais leve para abrir |
+| `esquema/` | O esquema em KiCad e em [PDF](esquema/TC2048_PCP4_306-950100-04B.pdf), gerado a partir da placa, com os mesmos nomes de redes. Ver [esquema/README.md](esquema/README.md) |
 | `explorer/` | Explorador interactivo: clica-se numa pista, furo ou via e tudo o que está ligado fica destacado, com a lista de pinos |
 | `sim/` | Simulação da placa gerada a partir do PCB (Z80 + SCLD + ROM + RAM): arranca e aceita `LOAD ""`. Ver [sim/README.md](sim/README.md) |
 | `BOM.md`, `bom.csv` | Lista de peças tirada do ficheiro KiCad |
@@ -121,7 +122,7 @@ O objectivo é uma cópia fiel, com estas excepções feitas de propósito:
 - Em falta como componentes: Q6, R22, J4, LK2, LK3, W1, W4.
 - Medida exacta da placa: o contorno vem dos scans (a largura foi reduzida 0,4 mm do lado direito, pelo scan de baixo); falta confirmar com paquímetro na placa real.
 - Restam dois avisos de distância curta no DRC: `CSYNC` a 0,12 mm do pino 1 do U6 e `RGB_OR` a 0,15 mm do furo 2 do C29.
-- Esquema (schematic) feito a partir deste PCB: por fazer.
+- Correr o ERC do KiCad no [esquema](esquema/README.md).
 
 ## Como foi feito
 
