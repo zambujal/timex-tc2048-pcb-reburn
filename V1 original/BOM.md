@@ -169,7 +169,7 @@ Peças que a placa leva mas que ainda não estão no ficheiro como componentes, 
 
 - Q6, R22, J4, LK2, LK3, W1 e W4 (lugares existentes na placa, ainda por pôr no KiCad).
 - Ficha do teclado (14 vias) e o próprio teclado.
-- Anel de ferrite e fio para a bobina L1, se for enrolada à mão.
+- Anel de ferrite e fio para a bobina L1, se for enrolada à mão. Em alternativa, um módulo Pololu S13V25F12 faz os 12 V e dispensa 16 peças: ver [FONTE_12V_POLOLU.md](FONTE_12V_POLOLU.md).
 - Dissipador para o regulador 7805.
 - Suportes para os integrados, se quiseres: 1 × PLCC-68 (SCLD), 1 × DIP-40, 1 × DIP-28, 4 × DIP-20, 6 × DIP-18, 2 × DIP-16, 1 × DIP-14.
 - Caixa, e cabo e modulador/saída de vídeo conforme a montagem.

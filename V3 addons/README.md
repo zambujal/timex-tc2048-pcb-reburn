@@ -87,6 +87,7 @@ Só mudam o `scld.vhd` e o `scld_regs.vhd`:
 
 ## Antes de fabricar
 
+- O conversor de 12 V é igual ao da V1 e também se pode trocar por um módulo Pololu: ver [FONTE_12V_POLOLU.md](../V1%20original/FONTE_12V_POLOLU.md).
 - Correr o DRC do KiCad neste ficheiro (a pista nova do A14 da ROM foi traçada automaticamente: 230 mm e 9 vias; é um sinal parado, mas só foi conferida por programa).
 - Os pads do SCLD são de montagem em superfície (68 pads, filas a 24,5 × 25,0 mm): confirmar com o socket a usar.
 - Os pontos em aberto da V1 continuam a valer: medidas tiradas só do scan e peças que faltam no KiCad. Das folgas apertadas resta uma: 0,15 mm entre `RGB_OR` e o C29.
