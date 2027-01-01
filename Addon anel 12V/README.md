@@ -1,4 +1,4 @@
-# Timex Computer 2048/2068 — bobina dos 12 V num anel de ferrite
+# Timex Computer 2048/2068 e ZX Spectrum — bobina dos 12 V num anel de ferrite
 
 A bobina original do conversor (L1) não é uma peça que se arranje hoje à venda. Este addon é para a **enrolar à mão num anel de ferrite** e voltar a ter, com o circuito de época, as tensões que a placa precisa: **+12 V** e **−5 V**.
 
@@ -6,7 +6,7 @@ A bobina original do conversor (L1) não é uma peça que se arranje hoje à ven
 
 > **Estado: trabalho para se ir fazendo.** As ligações foram tiradas do ficheiro KiCad da placa. **As espiras são calculadas e ainda não foram testadas.** Os resultados vão sendo postos aqui.
 
-> **2048 e 2068:** o esquema e as referências são os da placa do **TC2048** (306-950100-04B). Num TC2068 ainda não foi verificado: confirma o circuito da tua placa antes de montar.
+> **A que máquina se aplica:** o esquema, as referências e as espiras desta página são os da placa do **TC2048** (306-950100-04B). O TC2068 ainda vai ser visto numa máquina real. No ZX Spectrum a ideia é a mesma, mas **a bobina e o transístor são outros**: ver [ZX Spectrum](#zx-spectrum).
 
 ## Porque é que isto existe
 
@@ -48,6 +48,21 @@ Enrola o A, faz um laço (a tomada) e continua com o B **no mesmo sentido**. O B
 | 2 | tomada (emissor do Q1) |
 | 3 | fim do B (VAC) |
 
+## ZX Spectrum
+
+O ZX Spectrum 48K usa a mesma ideia, uma bobina a oscilar para tirar +12 V e −5 V dos 9 V, e a bobina também se pode rebobinar. Mas **não é a mesma bobina** e não se pode copiar a tabela de cima:
+
+| | TC2048 | ZX Spectrum 48K |
+|---|---|---|
+| Bobina | um fio com tomada | dois enrolamentos separados |
+| Espiras | 20 + 3 a 4 no anel (calculadas) | 39 e 13 na original, segundo o [Spectrum for Everyone](https://www.spectrumforeveryone.com/wp-content/uploads/2023/11/ZX_Spectrum_Issue_1_Layout_v1.pdf); algumas Issue 1 tinham 41 e 15 |
+| Transístor da bobina | Q1, ZTX750 (PNP) | TR4, ZTX650 (**NPN**), com o TR5 a regular |
+| Quem usa as tensões | MC1377 (+12 V) e a ficha | as memórias 4116 (+12 V e −5 V) e a ficha |
+
+As espiras do Spectrum são para o núcleo original. Num anel têm de ser calculadas de novo, o que **ainda não foi feito**.
+
+**Cuidado no Spectrum:** sem os −5 V, as memórias 4116 podem queimar. Ensaiar fora da placa e medir as duas tensões antes de a ligar às memórias.
+
 ## O que vou fazer
 
 - [ ] Enrolar o primeiro anel, 20 + 4 espiras
@@ -56,7 +71,8 @@ Enrola o A, faz um laço (a tomada) e continua com o B **no mesmo sentido**. O B
 - [ ] Juntar C23, C24, D15, D16, R53 e D19, e medir os −5 V
 - [ ] Acertar as espiras e pôr aqui os números finais, com fotos da onda
 - [ ] Montar na placa nova e ver a cor a funcionar
-- [ ] Verificar se o mesmo serve num TC2068
+- [ ] Tirar dados de um Timex 2068 verdadeiro: a bobina, as peças e as tensões, e comparar com o 2048
+- [ ] Calcular e ensaiar um anel para o ZX Spectrum
 
 ## Ensaio na bancada
 
